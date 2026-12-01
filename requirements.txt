@@ -1,0 +1,7 @@
+numpy
+opencv-python
+pystackreg
+tifffile
+matplotlib
+tkinterdnd2>=0.7.0
+scipy
